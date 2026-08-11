@@ -12,7 +12,7 @@
 |---|---|
 |Lâm Thành Bảo | Thành viên A, phụ trách CP1 (Backend/Logging) |
 |Đinh Văn Sinh  | Thành viên B, phụ trách CP2 (SRE/Langfuse/SLO/Alerts) |
-|Lường Duy Thái | Thành viên C, phụ trách CP3 (QA/Dashboard/Incident/Report) |
+|Lường Duy Thái - 2A202601021 | Thành viên C, phụ trách CP3 (QA/Dashboard/Incident/Report) |
 
 ## 2. Kết quả kỹ thuật
 
@@ -91,9 +91,9 @@ Hàm `retrieve()` trong module RAG (`app/mock_rag.py`) bị dính sự cố chè
 
 | Thành viên | Phần việc | Commit/PR | Điều đã học |
 |---|---|---|---|
-| Thành Bảo | CP1: Correlation ID middleware, log enrichment, JSON logging và PII redaction | `981dfdd` | Contextvars truyền metadata xuyên suốt request; PII phải được scrub trước khi render và ghi JSON. |
-| Văn Sinh | CP2: Langfuse, prompt versioning, SLO, alert rules và runbook | `f47c7b8` | SLO/alert phải dựa trên triệu chứng; prompt version và correlation ID giúp nối trace với log. |
-| Duy Thái | CP3: Thiết kế Dashboard Spec, thực thi Load Test (k6/scripts), điều tra incident Challenge và hoàn thiện báo cáo tổng hợp. | `e2a1b9f` | Nắm vững quy trình điều tra 3 lớp (Metrics -> Traces -> Logs). Correlation ID là chìa khóa kết nối giữa log thô và Trace Waterfall để tìm Root Cause chính xác. |
+| Lâm Thành Bảo | CP1: Correlation ID middleware, log enrichment, JSON logging và PII redaction | `981dfdd` | Contextvars truyền metadata xuyên suốt request; PII phải được scrub trước khi render và ghi JSON. |
+| Đinh Văn Sinh | CP2: Langfuse, prompt versioning, SLO, alert rules và runbook | `f47c7b8` | SLO/alert phải dựa trên triệu chứng; prompt version và correlation ID giúp nối trace với log. |
+| Lường Duy Thái | CP3: Thiết kế Dashboard Spec, thực thi Load Test (k6/scripts), điều tra incident Challenge và hoàn thiện báo cáo tổng hợp. | `e2a1b9f` | Nắm vững quy trình điều tra 3 lớp (Metrics -> Traces -> Logs). Correlation ID là chìa khóa kết nối giữa log thô và Trace Waterfall để tìm Root Cause chính xác. |
 
 ## 8. Bonus
 
