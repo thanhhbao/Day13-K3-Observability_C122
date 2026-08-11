@@ -23,7 +23,6 @@ def test_scrub_common_vietnamese_phone_formats() -> None:
         assert "REDACTED_PHONE_VN" in out
 
 
-<<<<<<< HEAD
 def test_scrub_passport_and_address() -> None:
     out = scrub_text("Passport B1234567; Địa chỉ: 123 Nguyễn Trãi, Hà Nội")
 
@@ -31,7 +30,8 @@ def test_scrub_passport_and_address() -> None:
     assert "123 Nguyễn Trãi" not in out
     assert "REDACTED_PASSPORT" in out
     assert "REDACTED_ADDRESS" in out
-=======
+
+
 def test_log_processor_scrubs_nested_values() -> None:
     event = {
         "event": "request_failed",
@@ -47,4 +47,3 @@ def test_log_processor_scrubs_nested_values() -> None:
     assert "090 123 4567" not in str(scrubbed)
     assert scrubbed["payload"]["detail"] == "Contact [REDACTED_EMAIL]"
     assert scrubbed["payload"]["items"] == ["Call [REDACTED_PHONE_VN]"]
->>>>>>> abc0a7cad16451036fd37f51ced9a2b35a93f6a8

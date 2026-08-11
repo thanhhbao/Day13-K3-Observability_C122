@@ -27,7 +27,14 @@ class LabAgent:
         self.llm = FakeLLM(model=model)
 
     @observe(as_type="generation", capture_input=False, capture_output=False)
-    def run(self, user_id: str, feature: str, session_id: str, message: str) -> AgentResult:
+    def run(
+        self,
+        user_id: str,
+        feature: str,
+        session_id: str,
+        message: str,
+        correlation_id: str,
+    ) -> AgentResult:
         started = time.perf_counter()
         docs = retrieve(message)
         langfuse_client = get_langfuse_client()
@@ -52,6 +59,7 @@ class LabAgent:
                 "prompt_label": prompt.label,
                 "prompt_version": prompt.version,
                 "prompt_source": prompt.source,
+                "correlation_id": correlation_id,
             },
         )
         langfuse_client.update_current_generation(
@@ -64,6 +72,7 @@ class LabAgent:
                 "prompt_version": prompt.version,
                 "prompt_source": prompt.source,
                 "prompt_fetch_error": prompt.fetch_error,
+                "correlation_id": correlation_id,
             },
             usage_details={
                 "prompt_tokens": response.usage.input_tokens,

@@ -12,7 +12,7 @@ Mỗi alert phải dựa trên triệu chứng người dùng hoặc SLO, không
 - Kiểm tra: xác định feature và thời gian trên dashboard; mở trace chậm để so sánh retrieval/LLM span; tìm log bằng session hoặc correlation ID.
 - Mitigation: giảm concurrency, bật fallback retrieval hoặc rollback thay đổi gần nhất. Với practice, tắt `rag_slow` sau khi lưu evidence.
 - Xác nhận phục hồi: P95 <= 3000 ms liên tục 10 phút.
-- Owner: SRE & Alerts Engineer.
+- Owner: Văn Sinh - SRE & Alerts Engineer.
 
 ## High error rate
 
@@ -24,7 +24,7 @@ Mỗi alert phải dựa trên triệu chứng người dùng hoặc SLO, không
 - Kiểm tra: xem error breakdown; mở trace lỗi để tìm span đầu tiên thất bại; đối chiếu log `request_failed` và `error_type`.
 - Mitigation: bật fallback/circuit breaker, cô lập dependency lỗi hoặc rollback thay đổi gần nhất.
 - Xác nhận phục hồi: error rate <= 2% liên tục 10 phút và request thử thành công.
-- Owner: SRE & Alerts Engineer.
+- Owner: Văn Sinh - SRE & Alerts Engineer.
 
 ## Daily cost budget exceeded
 
@@ -36,4 +36,4 @@ Mỗi alert phải dựa trên triệu chứng người dùng hoặc SLO, không
 - Kiểm tra: xem cost/tokens panel; lọc trace có cost hoặc token cao; đối chiếu prompt version, feature và log cùng request.
 - Mitigation: giới hạn output token, giảm request bất thường hoặc rollback prompt làm tăng token.
 - Xác nhận phục hồi: tốc độ tăng cost trở lại baseline và nguyên nhân đã được kiểm soát.
-- Owner: SRE & Alerts Engineer.
+- Owner: Văn Sinh - SRE & Alerts Engineer.

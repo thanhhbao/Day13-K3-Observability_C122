@@ -1,0 +1,24 @@
+Generated: 2026-08-11
+Project prompt: day13-chat
+Authentication: valid
+Traces with correlation_id created by the final smoke test: 12
+
+candidate v2
+- trace_id=bf6ec7a9920a023117f0ce94a54e85c9 correlation_id=req-f7ccd30f
+
+baseline v1
+- trace_id=6b0ad235786b0b6569f30264f98dae55 correlation_id=req-bed231c5
+
+production v1
+- trace_id=07984888e23191ce57e37731186ea149 correlation_id=req-fb684cfd
+- trace_id=0bcea2cb0428d14bd9557f0be1d9bbb0 correlation_id=req-8a3ea94e
+- trace_id=d7e7ce4e160f6e27ee42c25827a87d6d correlation_id=req-e52ffec4
+- trace_id=3c274d50ac146c0c8a488b8cb70f28db correlation_id=req-4ff33b7f
+- trace_id=a1b9f4a26da65968d66bc21364819949 correlation_id=req-09018170
+- trace_id=3730b54c51dd2c37555f7c1cc357f992 correlation_id=req-f70067e9
+- trace_id=31011c2a6f7284a29e6ad86bfe141c27 correlation_id=req-305e8198
+- trace_id=a2ea55b8d755bac2acd0525198449d23 correlation_id=req-af24620d
+- trace_id=2dbde63d1eab94308b9745fb73191be0 correlation_id=req-4babaff0
+- trace_id=de1694f2b7d57c2f9b9508929f13b83a correlation_id=req-6d9ba7fd
+
+The baseline and candidate requests used the same session and input. Each trace metadata record includes prompt_name, prompt_label, prompt_version, prompt_source and correlation_id.

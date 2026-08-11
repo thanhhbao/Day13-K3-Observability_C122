@@ -28,25 +28,15 @@ def _scrub_value(value: Any) -> Any:
         return scrub_text(value)
     if isinstance(value, dict):
         return {key: _scrub_value(item) for key, item in value.items()}
-<<<<<<< HEAD
-    if isinstance(value, (list, tuple)):
-        return [_scrub_value(item) for item in value]
-=======
     if isinstance(value, list):
         return [_scrub_value(item) for item in value]
     if isinstance(value, tuple):
         return tuple(_scrub_value(item) for item in value)
->>>>>>> abc0a7cad16451036fd37f51ced9a2b35a93f6a8
     return value
 
 
 def scrub_event(_: Any, __: str, event_dict: dict[str, Any]) -> dict[str, Any]:
-<<<<<<< HEAD
-    event_dict.update({key: _scrub_value(value) for key, value in event_dict.items()})
-    return event_dict
-=======
     return {key: _scrub_value(value) for key, value in event_dict.items()}
->>>>>>> abc0a7cad16451036fd37f51ced9a2b35a93f6a8
 
 
 

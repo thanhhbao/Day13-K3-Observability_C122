@@ -4,19 +4,19 @@ alerts:
     condition: 'p95(response_sent.latency_ms, 5m) > 3000'
     duration: 5m
     type: symptom-based
-    owner: SRE & Alerts Engineer
+    owner: Văn Sinh - SRE & Alerts Engineer
     runbook: docs/alerts.md#high-latency-p95
   - name: HighErrorRate
     severity: critical
     condition: '100 * count(request_failed) / count(request_received) > 2'
     duration: 5m
     type: symptom-based
-    owner: SRE & Alerts Engineer
+    owner: Văn Sinh - SRE & Alerts Engineer
     runbook: docs/alerts.md#high-error-rate
   - name: DailyCostBudgetExceeded
     severity: warning
     condition: 'sum(response_sent.cost_usd, 24h) > 2.5'
     duration: 10m
     type: symptom-based
-    owner: SRE & Alerts Engineer
+    owner: Văn Sinh - SRE & Alerts Engineer
     runbook: docs/alerts.md#daily-cost-budget-exceeded

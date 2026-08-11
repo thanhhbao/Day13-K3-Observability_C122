@@ -4,19 +4,20 @@ Chỉ đặt evidence thật, không chứa API key, secret hoặc PII. Dẫn m�
 
 ## CP1
 
-- `cp1/validate-logs.txt`
+- `member-a-cp1.txt` là evidence tổng hợp hiện có.
+- `cp1/validate-logs.txt` đã tạo từ lần kiểm tra cuối.
 - `cp1/correlation-id.png`
 - `cp1/pii-redacted.png`
 
 ## CP2
 
-- `cp2/langfuse-traces-10.png`
+- `cp2/langfuse-traces.txt` đã có 12 trace ID thật; vẫn cần ảnh danh sách trace trên UI.
 - `cp2/trace-waterfall.png`
 - `cp2/prompt-versions.png`
 - `cp2/prompt-baseline-trace.png`
 - `cp2/prompt-candidate-trace.png`
 - `cp2/prompt-rollback.png`
-- `cp2/dashboard-validator.txt`
+- `cp2/dashboard-validator.txt` đã tạo từ validator cuối.
 - `cp2/dashboard-runtime.png`
 
 ## CP3
