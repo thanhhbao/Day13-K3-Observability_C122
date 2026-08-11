@@ -1,4 +1,4 @@
-Member A - CP1 Logging and Correlation Evidence
+Thành Bảo - CP1 Logging and Correlation Evidence
 Generated: 2026-08-11
 Implementation commit: 981dfdd
 

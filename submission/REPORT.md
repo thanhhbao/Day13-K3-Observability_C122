@@ -6,6 +6,9 @@
 - Repository URL:
 - Commit SHA cuối:
 - Thành viên và vai trò:
+  - Thành Bảo — Thành viên A, phụ trách CP1 (Backend/Logging).
+  - Văn Sinh — Thành viên B, phụ trách CP2 (SRE/Langfuse/SLO/Alerts).
+  - Duy Thái — Thành viên C, phụ trách CP3 (QA/Dashboard/Incident/Report).
 
 ## 2. Kết quả kỹ thuật
 
@@ -52,9 +55,11 @@ Với mỗi thành viên, ghi rõ nhiệm vụ và link commit/PR tương ứng.
 
 | Thành viên | Phần việc | Commit/PR | Điều đã học |
 |---|---|---|---|
-| Thành viên A | CP1: Correlation ID middleware, log enrichment, JSON logging và PII redaction | `981dfdd` | Contextvars giúp truyền metadata xuyên suốt request; PII phải được scrub trước khi render và ghi JSON. |
+| Thành Bảo | CP1: Correlation ID middleware, log enrichment, JSON logging và PII redaction | `981dfdd` | Contextvars giúp truyền metadata xuyên suốt request; PII phải được scrub trước khi render và ghi JSON. |
+| Văn Sinh | CP2 | | |
+| Duy Thái | CP3 | | |
 
-### 7.1. Báo cáo cá nhân — Thành viên A
+### 7.1. Báo cáo cá nhân — Thành Bảo
 
 #### Phạm vi thực hiện
 
