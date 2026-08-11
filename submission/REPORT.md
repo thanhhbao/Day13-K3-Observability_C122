@@ -6,18 +6,21 @@
 - Repository URL:
 - Commit SHA cuối:
 - Thành viên và vai trò:
+  - Thành Bảo — Thành viên A, phụ trách CP1 (Backend/Logging).
+  - Văn Sinh — Thành viên B, phụ trách CP2 (SRE/Langfuse/SLO/Alerts).
+  - Duy Thái — Thành viên C, phụ trách CP3 (QA/Dashboard/Incident/Report).
 
 ## 2. Kết quả kỹ thuật
 
-- Điểm `validate_logs.py`:
+- Điểm `validate_logs.py`: 100/100
 - Tổng số traces:
-- Số PII leak còn lại:
+- Số PII leak còn lại: 0
 - Link/đường dẫn dashboard:
 
 ## 3. Logging và tracing
 
-- Evidence correlation ID:
-- Evidence PII redaction:
+- Evidence correlation ID: `submission/evidence/member-a-cp1.txt`
+- Evidence PII redaction: `submission/evidence/member-a-cp1.txt`
 - Evidence trace waterfall:
 - Giải thích một span đáng chú ý:
 
@@ -52,4 +55,6 @@ Với mỗi thành viên, ghi rõ nhiệm vụ và link commit/PR tương ứng.
 
 | Thành viên | Phần việc | Commit/PR | Điều đã học |
 |---|---|---|---|
-| | | | |
+| Thành Bảo | CP1: Correlation ID middleware, log enrichment, JSON logging và PII redaction | `981dfdd` | Contextvars giúp truyền metadata xuyên suốt request; PII phải được scrub trước khi render và ghi JSON. |
+| Văn Sinh | CP2 | | |
+| Duy Thái | CP3 | | |
