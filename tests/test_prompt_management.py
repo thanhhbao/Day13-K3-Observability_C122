@@ -134,3 +134,12 @@ def test_sdk_fallback_is_not_reported_as_managed_prompt() -> None:
     assert resolved.version == "local-v1"
     assert resolved.fetch_error == "LangfuseFallback"
     assert resolved.managed_prompt is None
+
+
+def test_prompt_catalog_defines_two_valid_versions() -> None:
+    from app.langfuse_setup import load_prompt_catalog
+
+    prompt = load_prompt_catalog()
+
+    assert prompt["name"] == "day13-chat"
+    assert [version["id"] for version in prompt["versions"]] == ["v1", "v2"]

@@ -21,3 +21,5 @@
 - Custom metric hoặc automation do nhóm tự xây.
 
 Ảnh phải đặt trong `submission/evidence/` và được dẫn lại bằng đường dẫn tương đối trong `submission/REPORT.md`.
+
+Quy ước tên file và thư mục bàn giao nằm tại [`submission/evidence/README.md`](../submission/evidence/README.md).

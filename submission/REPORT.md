@@ -23,18 +23,18 @@
 
 ## 4. Prompt versioning
 
-- Prompt name:
-- Version/label baseline:
-- Version/label candidate:
-- Trace ID của mỗi version:
-- Bằng chứng đổi label hoặc rollback:
+- Prompt name: `day13-chat`
+- Version/label baseline: `<version-id>` / `baseline`, `production`
+- Version/label candidate: `<version-id>` / `candidate`
+- Trace ID của mỗi version: `<baseline-trace-id>`, `<candidate-trace-id>`
+- Bằng chứng đổi label hoặc rollback: `submission/evidence/cp2/<file-rollback>.png`
 
 ## 5. Dashboard, SLO và alerts
 
 - Kết quả `validate_dashboard.py`:
 - Evidence dashboard:
-- SLO đã chọn và lý do:
-- Alert rules và runbook:
+- SLO đã chọn và lý do: P95 <= 3000 ms, error rate <= 2%, daily cost <= 2.5 USD và quality trung bình >= 0.75; xem `config/slo.yaml`.
+- Alert rules và runbook: `config/alert_rules.yaml`, `docs/alerts.md`.
 
 ## 6. Điều tra challenge
 
@@ -53,3 +53,10 @@ Với mỗi thành viên, ghi rõ nhiệm vụ và link commit/PR tương ứng.
 | Thành viên | Phần việc | Commit/PR | Điều đã học |
 |---|---|---|---|
 | | | | |
+
+## 8. Bonus
+
+- Hạng mục: automation tạo prompt v1/v2 có dry-run và explicit `--apply`.
+- Source: `app/langfuse_setup.py`, `config/prompts.yaml`.
+- Evidence: `submission/evidence/bonus/<file-evidence>`.
+- Kết quả/giá trị mang lại: `<điền sau khi chạy thật; không tự ước lượng điểm>`.

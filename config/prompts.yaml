@@ -1,0 +1,19 @@
+prompt:
+  name: day13-chat
+  type: text
+  versions:
+    - id: v1
+      labels: [baseline, production]
+      commit_message: Baseline prompt for Day 13
+      template: |-
+        Feature={{feature}}
+        Docs={{docs}}
+        Question={{message}}
+    - id: v2
+      labels: [candidate]
+      commit_message: Concise candidate prompt for Day 13
+      template: |-
+        Answer concisely in at most three bullet points using only the supplied docs.
+        Feature={{feature}}
+        Docs={{docs}}
+        Question={{message}}

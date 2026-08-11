@@ -1,0 +1,4 @@
+DRY RUN: day13-chat
+- v1: labels=['baseline', 'production']
+- v2: labels=['candidate']
+Chạy lại với --apply sau khi kiểm tra project và .env.
