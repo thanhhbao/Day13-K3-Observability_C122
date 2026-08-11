@@ -1,0 +1,23 @@
+Generated: 2026-08-11
+Sources: config/slo.yaml, config/alert_rules.yaml, docs/alerts.md
+Owner: Văn Sinh - SRE & Alerts Engineer
+
+1. HighLatencyP95
+   SLO: p95(response_sent.latency_ms) <= 3000 ms
+   Alert: p95 over 5m > 3000 ms for 5m
+   Severity: warning
+   Runbook: docs/alerts.md#high-latency-p95
+
+2. HighErrorRate
+   SLO: request_failed / request_received * 100 <= 2%
+   Alert: error rate > 2% for 5m
+   Severity: critical
+   Runbook: docs/alerts.md#high-error-rate
+
+3. DailyCostBudgetExceeded
+   SLO: rolling 24h cost <= 2.5 USD
+   Alert: rolling 24h cost > 2.5 USD for 10m
+   Severity: warning
+   Runbook: docs/alerts.md#daily-cost-budget-exceeded
+
+Each runbook documents user impact, first checks, mitigation, recovery criteria and owner. All three primary alerts are symptom-based.
