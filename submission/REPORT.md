@@ -4,7 +4,7 @@
 
 - **Tên nhóm:** C122
 - **Repository URL:** https://github.com/thanhhbao/Day13-K3-Observability_C122
-- **Commit SHA cuối:** `981dfdd` (cập nhật sau commit nộp bài cuối)
+- **Commit SHA cuối:** `a488de8`
 
 **Thành viên và vai trò:**
 
