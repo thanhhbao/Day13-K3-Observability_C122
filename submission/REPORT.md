@@ -10,8 +10,8 @@
 
 | Thành viên | Vai trò |
 |---|---|
-|Lâm Thành Bảo | Thành viên A, phụ trách CP1 (Backend/Logging) |
-|Đinh Văn Sinh  | Thành viên B, phụ trách CP2 (SRE/Langfuse/SLO/Alerts) |
+|Lâm Thành Bảo - 2A202601719| Thành viên A, phụ trách CP1 (Backend/Logging) |
+|Đinh Văn Sinh - 2A202601613 | Thành viên B, phụ trách CP2 (SRE/Langfuse/SLO/Alerts) |
 |Lường Duy Thái - 2A202601021 | Thành viên C, phụ trách CP3 (QA/Dashboard/Incident/Report) |
 
 ## 2. Kết quả kỹ thuật
