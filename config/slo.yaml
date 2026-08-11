@@ -3,14 +3,26 @@ window: 28d
 slis:
   latency_p95_ms:
     objective: 3000
+    operator: lte
+    unit: ms
     target: 99.5
-    note: Replace with your group's target
+    source: response_sent.latency_ms
   error_rate_pct:
     objective: 2
+    operator: lte
+    unit: percent
     target: 99.0
+    numerator: request_failed
+    denominator: request_received
   daily_cost_usd:
     objective: 2.5
+    operator: lte
+    unit: usd
     target: 100.0
+    source: response_sent.cost_usd
   quality_score_avg:
     objective: 0.75
+    operator: gte
+    unit: score_0_to_1
     target: 95.0
+    source: response_sent.quality_score
