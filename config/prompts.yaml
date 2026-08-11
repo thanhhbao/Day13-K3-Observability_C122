@@ -1,19 +1,27 @@
 prompt:
-  name: day13-chat
-  type: text
+  name: "day13-chat"
+  type: "text"
   versions:
-    - id: v1
-      labels: [baseline, production]
-      commit_message: Baseline prompt for Day 13
-      template: |-
-        Feature={{feature}}
-        Docs={{docs}}
-        Question={{message}}
-    - id: v2
-      labels: [candidate]
-      commit_message: Concise candidate prompt for Day 13
-      template: |-
-        Answer concisely in at most three bullet points using only the supplied docs.
-        Feature={{feature}}
-        Docs={{docs}}
-        Question={{message}}
+    - id: "v1"
+      labels: ["production"]
+      commit_message: "Prompt v1 - Baseline production"
+      template: |
+        Tính năng: {{feature}}
+        Tài liệu tham khảo:
+        {{docs}}
+
+        Yêu cầu người dùng: {{message}}
+
+        Hãy trả lời câu hỏi một cách ngắn gọn, chính xác dựa trên tài liệu tham khảo.
+
+    - id: "v2"
+      labels: ["staging"]
+      commit_message: "Prompt v2 - Phân tích chuyên sâu Observability"
+      template: |
+        Tính năng: {{feature}}
+        Tài liệu tham khảo:
+        {{docs}}
+
+        Yêu cầu người dùng: {{message}}
+
+        Bạn là một chuyên gia về AI Observability. Hãy phân tích kỹ lưỡng các thông số kỹ thuật và đưa ra câu trả lời chi tiết.

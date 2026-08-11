@@ -1,4 +1,12 @@
-DRY RUN: day13-chat
-- v1: labels=['baseline', 'production']
-- v2: labels=['candidate']
-Chạy lại với --apply sau khi kiểm tra project và .env.
+﻿============================================================
+≡ƒöì DRY RUN MODE: day13-chat
+============================================================
+- Version ID: v1
+  Labels:     ['production']
+  Commit Msg: Prompt v1 - Baseline production
+- Version ID: v2
+  Labels:     ['staging']
+  Commit Msg: Prompt v2 - Ph├ón t├¡ch chuy├¬n s├óu Observability
+============================================================
+≡ƒæë Trß║íng th├íi: Kiß╗âm tra cß║Ñu h├¼nh Hß╗óP Lß╗å.
+≡ƒÆí H├úy chß║íy lß║íi vß╗¢i cß╗¥ '--apply' sau khi kiß╗âm tra th├┤ng sß╗æ v├á file .env.
