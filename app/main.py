@@ -3,6 +3,7 @@ from __future__ import annotations
 import os
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware  # <-- Import CORSMiddleware
 from fastapi.responses import JSONResponse
 from structlog.contextvars import bind_contextvars
 
@@ -17,8 +18,21 @@ from .tracing import tracing_enabled
 
 configure_logging()
 log = get_logger()
+
 app = FastAPI(title="Day 13 Observability Lab")
+
+# 1. Thêm CORSMiddleware để cho phép file HTML gửi request không bị chặn
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],        # Cho phép tất cả nguồn (VD: file://, http://localhost)
+    allow_credentials=True,
+    allow_methods=["*"],        # Cho phép tất cả các method (GET, POST, OPTIONS, ...)
+    allow_headers=["*"],        # Cho phép tất cả headers
+)
+
+# 2. Thêm Middleware xử lý Correlation ID
 app.add_middleware(CorrelationIdMiddleware)
+
 agent = LabAgent()
 
 
