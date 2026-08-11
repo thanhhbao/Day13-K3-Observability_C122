@@ -1,4 +1,5 @@
 from app.pii import scrub_text
+from app.logging_config import scrub_event
 
 
 def test_scrub_email() -> None:
@@ -20,3 +21,20 @@ def test_scrub_common_vietnamese_phone_formats() -> None:
         out = scrub_text(f"Contact: {phone_number}")
         assert phone_number not in out
         assert "REDACTED_PHONE_VN" in out
+
+
+def test_log_processor_scrubs_nested_values() -> None:
+    event = {
+        "event": "request_failed",
+        "payload": {
+            "detail": "Contact student@vinuni.edu.vn",
+            "items": ["Call 090 123 4567"],
+        },
+    }
+
+    scrubbed = scrub_event(None, "error", event)
+
+    assert "student@vinuni.edu.vn" not in str(scrubbed)
+    assert "090 123 4567" not in str(scrubbed)
+    assert scrubbed["payload"]["detail"] == "Contact [REDACTED_EMAIL]"
+    assert scrubbed["payload"]["items"] == ["Call [REDACTED_PHONE_VN]"]
